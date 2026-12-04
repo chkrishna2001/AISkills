@@ -1,6 +1,6 @@
 # AISkills: project state
 
-Last updated 2026-12-01 by "branch and worktree rule" session.
+Last updated 2026-12-04 by "deterministic waiter idea" discussion.
 
 ## Purpose & shape
 - Repo of reusable AI agent skills. Remote: https://github.com/chkrishna2001/AISkills
@@ -15,9 +15,10 @@ Last updated 2026-12-01 by "branch and worktree rule" session.
 
 ## Remaining
 - Decide whether to merge `code-diff-skill` into `main`.
+- Idea (discussed, not approved or designed): a "deterministic wait" plugin. A C# waiter CLI (mandatory timeout, always a final result, state saved to disk), wake-up via the host's background-command completion, hooks that block sleep/polling loops. It cannot wake a closed session without a separate background service.
 
 ## Last session
-- Added a "Branches and worktrees" rule to the global `~/.claude/CLAUDE.md` (outside this repo) and created this doc. No code changed, no tests run.
+- Discussed the deterministic wait plugin idea and recorded it under Remaining. No code changed, no tests run.
 
 ## Next task
 - Merge `code-diff-skill` into `main`, once approved. Done when `main` contains commit 11b5f4e.
